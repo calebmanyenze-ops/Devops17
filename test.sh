@@ -1,1 +1,0 @@
-echo " HAII valentine mudashi"
